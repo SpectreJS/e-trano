@@ -10,7 +10,6 @@ export default defineConfig({
 				connexion: 'templates/connexion.html',
 				dashboard: 'templates/dashboard.html',
 				detailsAgence: 'templates/details_agence.html',
-				detailsOffres: 'templates/details_offres.html',
 				annonce: 'templates/form_annonce.html',
 				agences: 'templates/liste_agence.html',
 			},

@@ -5,7 +5,7 @@ type FooterLink = { label: string; href: string; router?: boolean };
 const footerGroups: { title: string; links: FooterLink[] }[] = [
   { title: 'Découvrir', links: [{ label: 'Acheter', href: '/offres?tx=vente', router: true }, { label: 'Louer', href: '/offres?tx=location', router: true }, { label: 'Terrains', href: '/offres?type=terrain', router: true }] },
   { title: 'Destinations', links: [{ label: 'Antananarivo', href: '/offres?ville=antananarivo', router: true }, { label: 'Nosy Be', href: '/offres?ville=nosy-be', router: true }, { label: 'Toamasina', href: '/offres?ville=toamasina', router: true }] },
-  { title: 'Professionnels', links: [{ label: 'Agences immobilières', href: '/templates/liste_agence.html' }, { label: 'Déposer une annonce', href: '/templates/form_annonce.html' }] },
+  { title: 'Professionnels', links: [{ label: 'Agences immobilières', href: '/agences', router: true }, { label: 'Déposer une annonce', href: '/templates/form_annonce.html' }] },
   { title: 'Informations', links: [{ label: 'À propos', href: '/#apropos', router: true }, { label: 'Contact', href: '/#contact', router: true }, { label: "Conditions d'utilisation", href: '/#conditions', router: true }, { label: 'Confidentialité', href: '/#confidentialite', router: true }] },
 ];
 

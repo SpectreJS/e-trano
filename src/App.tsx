@@ -9,6 +9,8 @@ import PublishSection from './components/PublishSection';
 import SiteFooter from './components/SiteFooter';
 import OffersPage from './pages/Offres/OffersPage';
 import DetailsOffresPage from './pages/DetailsOffres/DetailsOffresPage';
+import AgencesPage from './pages/Agences/AgencesPage';
+import AgencyDetailsPage from './pages/Agences/AgencyDetailsPage';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import './styles/main.scss';
 
@@ -39,6 +41,8 @@ export default function App() {
       <Route path="/offres" element={<OffersPage />} />
       <Route path="/liste_offres.html" element={<OffersPage />} />
       <Route path="/offres/:id" element={<DetailsOffresPage />} />
+      <Route path="/agences" element={<AgencesPage />} />
+      <Route path="/agences/:id" element={<AgencyDetailsPage />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
