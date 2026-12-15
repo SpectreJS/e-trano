@@ -34,15 +34,19 @@ export default function OffersSearch({ draft, onDraftChange, activeFilters, onTo
             <input type="search" value={draft.query} onChange={(event) => update('query', event.target.value)} placeholder="Quartier, ville, mot-clé (ex. Ivandry, piscine)..." className="w-full rounded border border-light-outline bg-light-surface pl-11 pr-4 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-accent focus:ring-1 focus:ring-accent" />
           </label>
           <select aria-label="Transaction" value={draft.transaction} onChange={(event) => update('transaction', event.target.value)} className="rounded border border-light-outline bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent">
-            <option value="">Tous</option><option value="vente">À vendre</option><option value="location">À louer</option>
+            <option value="">Tous</option>
+            <option value="vente">À vendre</option>
+            <option value="location">À louer</option>
+            <option value="terrain">Terrain</option>
           </select>
           <select aria-label="Type de bien" value={draft.type} onChange={(event) => update('type', event.target.value)} className="rounded border border-light-outline bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent">
             <option value="">Tous types</option><option value="villa">Villa</option><option value="maison">Maison</option><option value="appartement">Appartement</option><option value="terrain">Terrain</option>
           </select>
           <select aria-label="Localisation" value={draft.city} onChange={(event) => update('city', event.target.value)} className="rounded border border-light-outline bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent">
-            <option value="">Tout Madagascar</option><option value="antananarivo">Antananarivo</option><option value="nosy-be">Nosy Be</option><option value="toamasina">Toamasina</option><option value="mahajanga">Mahajanga</option><option value="antsirabe">Antsirabe</option>
+            <option value="">Tout Madagascar</option><option value="antananarivo">Antananarivo</option><option value="nosy-be">Nosy Be</option><option value="toamasina">Toamasina</option><option value="mahajanga">Mahajanga</option><option value="antsirabe">Antsirabe</option><option value="toliara">Toliara</option><option value="fianarantsoa">Fianarantsoa</option>
           </select>
         </div>
+
 
         <button type="submit" className="md:col-span-1 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-obsidian-ink/90 transition-colors">Filtrer</button>
 
@@ -57,7 +61,7 @@ export default function OffersSearch({ draft, onDraftChange, activeFilters, onTo
           <label className="flex items-center gap-2"><span className="font-label text-label-md text-light-on-surface-variant">Trier par</span><select value={sortBy} onChange={(event) => onSortChange(event.target.value)} className="rounded border border-light-outline bg-light-surface px-3 py-1.5 font-label text-label-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent"><option value="relevance">Pertinence</option><option value="ascending">Prix croissant</option><option value="descending">Prix décroissant</option><option value="recent">Plus récentes</option></select></label>
         </div>
 
-        
+
       </form>
     </section>
   );

@@ -5,7 +5,7 @@ import SiteHeader from '../../components/SiteHeader';
 import { useScrollReveal } from '../../hooks/useScrollReveal';
 import OffersResults from './OffersResults';
 import OffersSearch from './OffersSearch';
-import { offers, readOfferSearch, type FilterKey, type Offer, type OfferSearch } from './offersData';
+import { offers, parseAriaryBudget, readOfferSearch, type FilterKey, type Offer, type OfferSearch } from './offersData';
 
 function normalizeSearchText(value: string) {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('fr');
@@ -42,6 +42,8 @@ export default function OffersPage() {
 
   const visibleOffers = offers.filter((offer) => {
     const query = normalizeSearchText(applied.query.trim());
+    const minBudget = parseAriaryBudget(applied.min);
+    const maxBudget = parseAriaryBudget(applied.max);
     const searchableText = [
       offer.title,
       offer.location,
@@ -58,6 +60,8 @@ export default function OffersPage() {
       && (!applied.transaction || offer.status === (applied.transaction === 'vente' ? 'À vendre' : 'À louer'))
       && (!applied.type || offer.type === applied.type)
       && (!applied.city || offer.city === applied.city)
+      && (minBudget === undefined || offer.numericPrice >= minBudget)
+      && (maxBudget === undefined || offer.numericPrice <= maxBudget)
       && (!activeFilters.includes('bedrooms') || offer.bedrooms >= 3)
       && (!activeFilters.includes('pool') || offer.pool)
       && (!activeFilters.includes('verified') || offer.verified)

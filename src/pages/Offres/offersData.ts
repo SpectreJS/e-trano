@@ -21,8 +21,10 @@ export type FilterKey = 'bedrooms' | 'pool' | 'verified' | 'budget';
 export type OfferSearch = {
   query: string;
   transaction: '' | 'vente' | 'location';
-  type: '' | Offer['type'];
-  city: '' | 'antananarivo' | 'nosy-be' | 'toamasina' | 'mahajanga' | 'antsirabe';
+  type: '' | Offer['type'] | 'studio';
+  city: '' | 'antananarivo' | 'nosy-be' | 'toamasina' | 'mahajanga' | 'antsirabe' | 'toliara' | 'fianarantsoa';
+  min: string;
+  max: string;
 };
 
 export const offers: Offer[] = [
@@ -74,7 +76,20 @@ export function readOfferSearch(search = window.location.search): OfferSearch {
   return {
     query: params.get('q') ?? '',
     transaction: transaction === 'vente' || transaction === 'location' ? transaction : '',
-    type: type === 'villa' || type === 'appartement' || type === 'maison' || type === 'terrain' ? type : '',
-    city: city === 'antananarivo' || city === 'nosy-be' || city === 'toamasina' || city === 'mahajanga' || city === 'antsirabe' ? city : '',
+    type: type === 'villa' || type === 'maison' || type === 'appartement' || type === 'terrain' || type === 'studio' ? type : '',
+    city: city === 'antananarivo' || city === 'nosy-be' || city === 'toamasina' || city === 'mahajanga' || city === 'antsirabe' || city === 'toliara' || city === 'fianarantsoa' ? city : '',
+    min: params.get('min') ?? '',
+    max: params.get('max') ?? '',
   };
+}
+
+export function parseAriaryBudget(value: string): number | undefined {
+  const normalized = value.trim().toLocaleLowerCase('fr').replace(/\s/g, '').replace(',', '.');
+  if (!normalized) return undefined;
+
+  const amount = Number.parseFloat(normalized.replace(/[^0-9.]/g, ''));
+  if (!Number.isFinite(amount)) return undefined;
+
+  const multiplier = normalized.includes('md') ? 1_000_000_000 : normalized.includes('m') ? 1_000_000 : 1;
+  return amount * multiplier;
 }
