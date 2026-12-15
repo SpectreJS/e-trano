@@ -1,0 +1,18 @@
+@use './abstracts/variables';
+@use './abstracts/mixins';
+@use './abstracts/functions';
+@use './abstracts/breakpoints';
+
+@use './base/reset';
+@use './base/normalize';
+@use './base/typography';
+@use './base/global';
+@use './themes/default';
+@use './components/icons';
+@use './layout/layout';
+@use './pages/accueil';
+@use './pages/offres';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
