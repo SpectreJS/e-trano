@@ -24,10 +24,8 @@ export default function HeroSection() {
                   </div>
                   <label className=""><span className="font-label text-label-md text-light-on-surface-variant">Type de bien</span><select name="type" className="w-full rounded border border-light-outline bg-light-surface-container px-3 py-2.5 font-body text-body-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent"><option value="">Tous les biens</option><option value="villa">Villa</option><option value="maison">Maison</option><option value="appartement">Appartement</option><option value="studio">Studio</option><option value="terrain">Terrain</option></select></label>
                   <label className=""><span className="font-label text-label-md text-light-on-surface-variant">Localisation</span><select name="ville" className="w-full rounded border border-light-outline bg-light-surface-container px-3 py-2.5 font-body text-body-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent"><option value="">Tout Madagascar</option><option value="antananarivo">Antananarivo</option><option value="nosy-be">Nosy Be</option><option value="toamasina">Toamasina</option><option value="mahajanga">Mahajanga</option><option value="antsirabe">Antsirabe</option><option value="toliara">Toliara</option><option value="fianarantsoa">Fianarantsoa</option></select></label>
-               </div>
-
-               <div className='ctn-btn-filter'>
                   <button type="submit" className="btn-filter px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-obsidian-ink/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent transition-colors duration-state-change"><span className="material-symbols-outlined text-[18px]" aria-hidden="true">search</span><span className="font-label text-label-lg">Explorer les biens</span></button>
+
                </div>
             </form>
             <div className="flex items-center justify-between pt-2">

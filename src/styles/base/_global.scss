@@ -42,16 +42,11 @@ button {
 
 .ctn-filter-accueil {
    display: grid;
-   grid-template-columns: repeat(3, 1fr);
+   grid-template-columns: repeat(3, 1fr) 200px;
    gap: 20px;
+   width: 100%;
 }
 
-.ctn-btn-filter{
-   margin-top: 20px;
-   width: 100%;
-   display: flex;
-  justify-content: center;
-}
 .btn-filter{
    align-self: center;
 }
