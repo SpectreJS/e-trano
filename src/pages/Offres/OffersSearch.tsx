@@ -35,7 +35,7 @@ export default function OffersSearch({ draft, onDraftChange, activeFilters, onTo
         <p className="font-body text-body-md text-light-on-surface-variant tabular-nums">{resultCount} bien{resultCount === 1 ? '' : 's'} sélectionné{resultCount === 1 ? '' : 's'} à Antananarivo &amp; Nosy Be</p>
       </div>
 
-      <form onSubmit={submit} className="bg-light-surface-container rounded-md p-4 border border-light-outline-variant flex flex-col gap-4">
+      <form data-reveal onSubmit={submit} className="bg-light-surface-container rounded-md p-4 border border-light-outline-variant flex flex-col gap-4">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-3 items-center">
           <label className="md:col-span-5 relative flex items-center">
             <span aria-hidden="true" className="material-symbols-outlined absolute left-3.5 text-[20px] text-light-on-surface-variant pointer-events-none">search</span>

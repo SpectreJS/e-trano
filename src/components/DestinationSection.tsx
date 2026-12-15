@@ -1,4 +1,5 @@
 type Destination = { name: string; region: string; count: number; image: string };
+import SmartLink from './SmartLink';
 
 const destinations: Destination[] = [
   { name: 'Antananarivo', region: 'Hautes Terres', count: 148, image: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1600&q=85' },
@@ -13,11 +14,11 @@ const destinations: Destination[] = [
 function DestinationCard({ destination, featured = false }: { destination: Destination; featured?: boolean }) {
   const city = destination.name.toLowerCase().replaceAll(' ', '-');
   return (
-    <a href={`./liste_offres.html?ville=${city}`} className={`group relative aspect-[3/4] rounded-md overflow-hidden ${featured ? 'lg:col-span-2 lg:aspect-auto lg:min-h-[420px]' : ''}`}>
+    <SmartLink data-reveal to={`/offres?ville=${city}`} className={`group relative aspect-[3/4] rounded-md overflow-hidden ${featured ? 'lg:col-span-2 lg:aspect-auto lg:min-h-[420px]' : ''}`}>
       <img src={destination.image} alt={destination.name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-media-zoom ease-media-zoom" />
       <div className="absolute inset-0 bg-gradient-to-t from-surface-dark/95 via-surface-dark/35 to-transparent" aria-hidden="true" />
       <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between text-pure-white"><div><span className="font-label text-label-md uppercase tracking-widest text-accent-tint">{destination.region}</span><h3 className={`font-headline ${featured ? 'text-headline-lg' : 'text-headline-md'} text-pure-white`}>{destination.name}</h3></div><span className="font-label text-label-md text-pure-white/90 tabular-nums">{destination.count} biens</span></div>
-    </a>
+    </SmartLink>
   );
 }
 

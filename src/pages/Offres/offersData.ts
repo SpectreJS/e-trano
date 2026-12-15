@@ -65,8 +65,8 @@ export const filterLabels: Record<FilterKey, string> = {
   budget: 'Budget max 1,5 Md Ar',
 };
 
-export function readOfferSearch(): OfferSearch {
-  const params = new URLSearchParams(window.location.search);
+export function readOfferSearch(search = window.location.search): OfferSearch {
+  const params = new URLSearchParams(search);
   const transaction = params.get('tx');
   const type = params.get('type');
   const city = params.get('ville');

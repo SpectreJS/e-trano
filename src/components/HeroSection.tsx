@@ -9,7 +9,7 @@ export default function HeroSection() {
           <h1 className="font-display text-display-xl-mobile md:text-display-xl text-pure-white text-balance">Le lieu où commence votre prochaine histoire.</h1>
           <p className="font-body text-body-lg text-pure-white max-w-xl text-pretty">Découvrez des propriétés d'exception à vendre et à louer partout à Madagascar.</p>
         </div>
-        <form action="./liste_offres.html" method="get" className="bg-light-surface-container text-light-on-surface rounded-md p-4 lg:p-5 border border-light-outline-variant">
+        <form data-reveal action="/offres" method="get" className="bg-light-surface-container text-light-on-surface rounded-md p-4 lg:p-5 border border-light-outline-variant">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-4 items-end">
             <div className="lg:col-span-2 flex flex-col gap-1.5">
               <span className="font-label text-label-md text-light-on-surface-variant">Transaction</span>

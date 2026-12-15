@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANORA — Connexion &amp; Inscription</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'linen-cream': '#F7F6F2',
+        'obsidian-ink': '#191919',
+        'warm-stone': '#77766F',
+        'champagne-gold': '#B58A58',
+        'deep-charcoal': '#171918',
+        'pure-white': '#FFFFFF',
+        'accent': '#B58A58',
+        'on-accent': '#191919',
+        'accent-deep': '#7C572A',
+        'on-accent-deep': '#FFFFFF',
+        'accent-tint': '#FFEEDF',
+        'on-accent-tint': '#2B1700',
+        'surface-dark': '#171918',
+        'on-surface-dark': '#F7F6F2',
+        'surface-dark-elevated': '#242625',
+        'on-surface-dark-muted': '#C9C6BE',
+        'success': '#2D5A43',
+        'on-success': '#FFFFFF',
+        'warning': '#8C5A1B',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#191919',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#5F5F58',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F6F2',
+        'light-on-surface': '#191919',
+        'light-surface-container-low': '#F3F1E8',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#E5E2DA',
+        'light-on-surface-variant': '#5F5F58',
+        'light-outline': '#C9C6BE',
+        'light-outline-variant': '#E5E2DA',
+        'dark-primary': '#F7F6F2',
+        'dark-on-primary': '#171918',
+        'dark-secondary': '#C9C6BE',
+        'dark-on-secondary': '#171918',
+        'dark-surface': '#171918',
+        'dark-on-surface': '#F7F6F2',
+        'dark-surface-container-low': '#1F2120',
+        'dark-surface-container': '#242625',
+        'dark-surface-container-high': '#31312B',
+        'dark-on-surface-variant': '#C9C6BE',
+        'dark-outline': '#474741',
+        'dark-outline-variant': '#31312B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'media-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'media-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'media-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script type="module" src="/src/LegacyChrome.tsx"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- COLONNE GAUCHE : FORMULAIRE MINIMALISTE -->
+    <main class="lg:col-span-6 flex flex-col justify-between px-6 sm:px-12 lg:px-16 py-10">
+      <header class="flex items-center justify-between">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3">
+          <span class="font-display text-headline-md tracking-widest uppercase text-light-on-surface">TANORA</span>
+          <span class="w-6 h-px bg-accent" aria-hidden="true"></span>
+        </a>
+        <a href="../homepage/Homepage.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+          <span>Accueil</span>
+        </a>
+      </header>
+
+      <div class="max-w-md w-full mx-auto my-12 flex flex-col gap-8">
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md uppercase tracking-widest text-accent-deep">Espace membre</span>
+          <h1 id="auth-title" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface">Bon retour parmi nous.</h1>
+          <p id="auth-subtitle" class="font-body text-body-md text-light-on-surface-variant">Accédez à vos favoris, vos messages et vos annonces immobilières à Madagascar.</p>
+        </div>
+
+        <!-- ONGLETS CONNEXION / INSCRIPTION -->
+        <div class="grid grid-cols-2 rounded border border-light-outline bg-light-surface-container-low p-1 gap-1" role="tablist">
+          <button type="button" role="tab" aria-selected="true" id="tab-login" onclick="switchAuth(&#39;login&#39;)" class="py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg transition-colors">
+            Connexion
+          </button>
+          <button type="button" role="tab" aria-selected="false" id="tab-register" onclick="switchAuth(&#39;register&#39;)" class="py-2.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors">
+            Créer un compte
+          </button>
+        </div>
+
+        <!-- FORMULAIRE CONNEXION -->
+        <form id="form-login" action="../tableau-bord/TableauBord.html" class="flex flex-col gap-5">
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-light-on-surface">Adresse email</span>
+            <input type="email" required placeholder="vous@exemple.mg" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-accent focus:ring-1 focus:ring-accent">
+          </label>
+
+          <label class="flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface">Mot de passe</span>
+              <button type="button" onclick="switchAuth(&#39;forgot&#39;)" class="font-label text-label-md text-accent-deep hover:underline">Mot de passe oublié ?</button>
+            </div>
+            <input type="password" required placeholder="••••••••" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md text-light-on-surface focus:border-accent focus:ring-1 focus:ring-accent">
+          </label>
+
+          <button type="submit" class="mt-2 w-full py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-obsidian-ink/90 font-label text-label-lg transition-colors">
+            Se connecter
+          </button>
+        </form>
+
+        <!-- FORMULAIRE INSCRIPTION -->
+        <form id="form-register" action="../tableau-bord/TableauBord.html" class="hidden flex-col gap-4">
+          <div class="grid grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Prénom</span>
+              <input type="text" required placeholder="Rindra" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Nom</span>
+              <input type="text" required placeholder="Rakotomalala" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+            </label>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Profil</span>
+            <select class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+              <option>Particulier (Acheteur / Locataire)</option>
+              <option>Propriétaire</option>
+              <option>Agence immobilière à Madagascar</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Adresse email</span>
+            <input type="email" required placeholder="vous@exemple.mg" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Mot de passe</span>
+            <input type="password" required placeholder="8 caractères minimum" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+          </label>
+          <button type="submit" class="mt-2 w-full py-3.5 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 font-label text-label-lg transition-colors">
+            Créer mon compte TANORA
+          </button>
+        </form>
+
+        <!-- MOT DE PASSE OUBLIÉ -->
+        <form id="form-forgot" class="hidden flex-col gap-5">
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-light-on-surface">Votre email d&#39;inscription</span>
+            <input type="email" required placeholder="vous@exemple.mg" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+          </label>
+          <button type="submit" class="w-full py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-obsidian-ink/90 font-label text-label-lg transition-colors">
+            Envoyer le lien de réinitialisation
+          </button>
+          <button type="button" onclick="switchAuth(&#39;login&#39;)" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface text-center">
+            Retour à la connexion
+          </button>
+        </form>
+      </div>
+
+      <footer class="font-body text-body-md text-light-on-surface-variant">
+        © 2026 TANORA — Madagascar
+      </footer>
+    </main>
+
+    <!-- COLONNE DROITE : PHOTOGRAPHIE ARCHITECTURALE -->
+    <aside class="hidden lg:block lg:col-span-6 relative bg-surface-dark">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjp7jqUUt9I2CFhZKGD9Hjz-Uxfd4W-ZUs1kKZWuCMdDtXtEA-b5238VPGIg3QItKLm63JbG3kqSOoXE1F2bTUUcQkfjXl4_tyLSSfDzG6Y2hyrfOlskf85hWT36CCOYTpzI0lBQ1QFhkhn9t7DAe50KWo5FiICSsT0pp3J07L2_Va-3iESRHUfts0JE0JoA-DAxkcvOcER1-bt11IuoZCa0yCDuy7c732A5q9eTTG3_2Nwmx7rULmYDgO" alt="Architecture tropicale à Nosy Be" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-surface-dark/90 via-surface-dark/35 to-transparent" aria-hidden="true"></div>
+      <div class="relative z-10 h-full flex flex-col justify-end p-14 text-pure-white">
+        <span class="font-label text-label-md uppercase tracking-widest text-accent-tint mb-2">Nosy Be — Madagascar</span>
+        <p class="font-display text-headline-lg text-pure-white max-w-md text-balance">
+          &#34;Une sélection rigoureuse de résidences et de terrains d&#39;exception à travers toute l&#39;île.&#34;
+        </p>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    function switchAuth(mode) {
+      const loginForm = document.getElementById('form-login');
+      const regForm = document.getElementById('form-register');
+      const forgotForm = document.getElementById('form-forgot');
+      const tabLogin = document.getElementById('tab-login');
+      const tabReg = document.getElementById('tab-register');
+      const title = document.getElementById('auth-title');
+      const sub = document.getElementById('auth-subtitle');
+
+      [loginForm, regForm, forgotForm].forEach(f => { f.classList.add('hidden'); f.classList.remove('flex'); });
+      [tabLogin, tabReg].forEach(t => {
+        t.classList.remove('bg-light-primary', 'text-light-on-primary');
+        t.classList.add('text-light-on-surface-variant');
+      });
+
+      if (mode === 'login') {
+        loginForm.classList.remove('hidden'); loginForm.classList.add('flex');
+        tabLogin.classList.add('bg-light-primary', 'text-light-on-primary');
+        title.textContent = 'Bon retour parmi nous.';
+        sub.textContent = 'Accédez à vos favoris, vos messages et vos annonces immobilières à Madagascar.';
+      } else if (mode === 'register') {
+        regForm.classList.remove('hidden'); regForm.classList.add('flex');
+        tabReg.classList.add('bg-light-primary', 'text-light-on-primary');
+        title.textContent = 'Rejoindre TANORA.';
+        sub.textContent = 'Créez votre compte pour sauvegarder vos biens favoris ou publier votre annonce.';
+      } else {
+        forgotForm.classList.remove('hidden'); forgotForm.classList.add('flex');
+        title.textContent = 'Réinitialiser le mot de passe.';
+        sub.textContent = 'Nous vous enverrons un lien sécurisé pour définir un nouveau mot de passe.';
+      }
+    }
+  </script>
+
+
+</body></html>

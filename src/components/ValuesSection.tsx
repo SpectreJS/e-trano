@@ -9,10 +9,10 @@ export default function ValuesSection() {
   return (
     <section className="py-24 max-w-7xl mx-auto px-5 lg:px-12">
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
-        <div className="lg:col-span-6"><div className="aspect-[4/3] rounded-md overflow-hidden border border-light-outline-variant"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85" alt="Détail architectural TANORA en pierre naturelle et bois" className="w-full h-full object-cover" /></div></div>
+        <div data-reveal className="lg:col-span-6"><div className="aspect-[4/3] rounded-md overflow-hidden border border-light-outline-variant"><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85" alt="Détail architectural TANORA en pierre naturelle et bois" className="w-full h-full object-cover" /></div></div>
         <div className="lg:col-span-6 flex flex-col gap-8">
           <div className="flex flex-col gap-3"><span className="font-label text-label-md uppercase tracking-widest text-accent-deep">L'exigence TANORA</span><h2 className="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Votre projet immobilier mérite le bon endroit.</h2></div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">{benefits.map((benefit) => <div key={benefit.title} className="flex flex-col gap-2 pt-4 border-t border-light-outline-variant"><span className="material-symbols-outlined text-[22px] text-accent-deep" aria-hidden="true">{benefit.icon}</span><h3 className="font-body text-title-md text-light-on-surface">{benefit.title}</h3><p className="font-body text-body-md text-light-on-surface-variant text-pretty">{benefit.description}</p></div>)}</div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">{benefits.map((benefit) => <div data-reveal key={benefit.title} className="flex flex-col gap-2 pt-4 border-t border-light-outline-variant"><span className="material-symbols-outlined text-[22px] text-accent-deep" aria-hidden="true">{benefit.icon}</span><h3 className="font-body text-title-md text-light-on-surface">{benefit.title}</h3><p className="font-body text-body-md text-light-on-surface-variant text-pretty">{benefit.description}</p></div>)}</div>
         </div>
       </div>
     </section>

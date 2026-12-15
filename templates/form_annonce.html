@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TANORA — Déposer une annonce immobilière</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'linen-cream': '#F7F6F2',
+        'obsidian-ink': '#191919',
+        'warm-stone': '#77766F',
+        'champagne-gold': '#B58A58',
+        'deep-charcoal': '#171918',
+        'pure-white': '#FFFFFF',
+        'accent': '#B58A58',
+        'on-accent': '#191919',
+        'accent-deep': '#7C572A',
+        'on-accent-deep': '#FFFFFF',
+        'accent-tint': '#FFEEDF',
+        'on-accent-tint': '#2B1700',
+        'surface-dark': '#171918',
+        'on-surface-dark': '#F7F6F2',
+        'surface-dark-elevated': '#242625',
+        'on-surface-dark-muted': '#C9C6BE',
+        'success': '#2D5A43',
+        'on-success': '#FFFFFF',
+        'warning': '#8C5A1B',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#191919',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#5F5F58',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F6F2',
+        'light-on-surface': '#191919',
+        'light-surface-container-low': '#F3F1E8',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#E5E2DA',
+        'light-on-surface-variant': '#5F5F58',
+        'light-outline': '#C9C6BE',
+        'light-outline-variant': '#E5E2DA',
+        'dark-primary': '#F7F6F2',
+        'dark-on-primary': '#171918',
+        'dark-secondary': '#C9C6BE',
+        'dark-on-secondary': '#171918',
+        'dark-surface': '#171918',
+        'dark-on-surface': '#F7F6F2',
+        'dark-surface-container-low': '#1F2120',
+        'dark-surface-container': '#242625',
+        'dark-surface-container-high': '#31312B',
+        'dark-on-surface-variant': '#C9C6BE',
+        'dark-outline': '#474741',
+        'dark-outline-variant': '#31312B',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'media-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'media-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'media-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <script type="module" src="/src/LegacyChrome.tsx"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER PARTAGÉ -->
+    <header class="sticky top-0 z-50 bg-light-surface-container text-light-on-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-5 lg:px-12 h-20 flex items-center justify-between gap-6">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3">
+          <span class="font-display text-headline-md tracking-widest uppercase">TANORA</span>
+          <span class="hidden sm:inline-block w-6 h-px bg-accent" aria-hidden="true"></span>
+        </a>
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-8">
+          <a href="../homepage/Homepage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Accueil</a>
+          <a href="../recherche/RechercheImmobiliere.html?tx=vente" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Acheter</a>
+          <a href="../recherche/RechercheImmobiliere.html?tx=location" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Louer</a>
+          <a href="../recherche/RechercheImmobiliere.html?type=terrain" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Terrains</a>
+          <a href="DepotAnnonce.html" class="font-label text-label-lg text-light-on-surface border-b border-accent pb-1">Publier une annonce</a>
+        </nav>
+        <div class="flex items-center gap-4">
+          <a href="../tableau-bord/TableauBord.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Mon espace</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl mx-auto w-full px-5 lg:px-12 py-12">
+      <div class="flex flex-col gap-3 max-w-2xl mb-10">
+        <span class="font-label text-label-md uppercase tracking-widest text-accent-deep">Publication d&#39;annonce</span>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface">Présentez votre propriété.</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">Complétez les informations ci-dessous pour publier votre bien auprès des acquéreurs et locataires à Madagascar.</p>
+      </div>
+
+      <!-- INDICATEUR D'ÉTAPES -->
+      <ol class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10">
+        <li class="p-4 rounded bg-light-surface-container border-2 border-accent flex items-center gap-3">
+          <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center tabular-nums">1</span>
+          <div>
+            <span class="font-label text-label-md text-light-on-surface block">Essentiel &amp; Localisation</span>
+            <span class="font-body text-body-md text-light-on-surface-variant">Type, prix en Ariary, ville</span>
+          </div>
+        </li>
+        <li class="p-4 rounded bg-light-surface-container border border-light-outline-variant flex items-center gap-3">
+          <span class="w-8 h-8 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md flex items-center justify-center tabular-nums">2</span>
+          <div>
+            <span class="font-label text-label-md text-light-on-surface block">Description &amp; Atouts</span>
+            <span class="font-body text-body-md text-light-on-surface-variant">Surfaces, équipements</span>
+          </div>
+        </li>
+        <li class="p-4 rounded bg-light-surface-container border border-light-outline-variant flex items-center gap-3">
+          <span class="w-8 h-8 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-md flex items-center justify-center tabular-nums">3</span>
+          <div>
+            <span class="font-label text-label-md text-light-on-surface block">Photographies &amp; Aperçu</span>
+            <span class="font-body text-body-md text-light-on-surface-variant">Vérification avant mise en ligne</span>
+          </div>
+        </li>
+      </ol>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+        <!-- FORMULAIRE -->
+        <form action="../tableau-bord/TableauBord.html" class="lg:col-span-7 bg-light-surface-container rounded-md border border-light-outline-variant p-6 sm:p-8 flex flex-col gap-8">
+
+          <!-- ÉTAPE 1 -->
+          <section class="flex flex-col gap-5">
+            <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-3">1. Type de transaction et bien</h2>
+
+            <div class="grid grid-cols-2 gap-4">
+              <label class="cursor-pointer">
+                <input type="radio" name="tx" value="À vendre" checked onchange="updatePreview()" class="sr-only peer">
+                <div class="p-4 rounded border border-light-outline peer-checked:border-light-primary peer-checked:bg-light-surface-container-low text-center font-label text-label-lg">Vente</div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="tx" value="À louer" onchange="updatePreview()" class="sr-only peer">
+                <div class="p-4 rounded border border-light-outline peer-checked:border-light-primary peer-checked:bg-light-surface-container-low text-center font-label text-label-lg">Location</div>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Type de propriété</span>
+                <select id="inp-type" onchange="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+                  <option value="Villa">Villa</option>
+                  <option value="Maison">Maison</option>
+                  <option value="Appartement">Appartement</option>
+                  <option value="Studio">Studio</option>
+                  <option value="Terrain">Terrain</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Ville / Région à Madagascar</span>
+                <select id="inp-city" onchange="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+                  <option value="Ivandry, Antananarivo">Antananarivo — Ivandry</option>
+                  <option value="Ankorondrano, Antananarivo">Antananarivo — Ankorondrano</option>
+                  <option value="Ambohibao, Antananarivo">Antananarivo — Ambohibao</option>
+                  <option value="Nosy Be">Nosy Be</option>
+                  <option value="Toamasina">Toamasina</option>
+                  <option value="Mahajanga">Mahajanga</option>
+                  <option value="Antsirabe">Antsirabe</option>
+                  <option value="Toliara">Toliara</option>
+                  <option value="Fianarantsoa">Fianarantsoa</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Titre de l&#39;annonce</span>
+                <input id="inp-title" type="text" value="Villa d&#39;architecte avec piscine" oninput="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Prix en Ariary (Ar)</span>
+                <input id="inp-price" type="text" value="850 000 000 Ar" oninput="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-3 font-body text-body-md tabular-nums focus:border-accent focus:ring-1 focus:ring-accent">
+              </label>
+            </div>
+          </section>
+
+          <!-- ÉTAPE 2 -->
+          <section class="flex flex-col gap-5">
+            <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-3">2. Description &amp; Caractéristiques</h2>
+            <div class="grid grid-cols-3 gap-4">
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Chambres</span>
+                <input id="inp-beds" type="number" value="4" oninput="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-2.5 font-body text-body-md tabular-nums">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Salles de bain</span>
+                <input id="inp-baths" type="number" value="3" oninput="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-2.5 font-body text-body-md tabular-nums">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-md text-light-on-surface">Surface (m²)</span>
+                <input id="inp-area" type="number" value="280" oninput="updatePreview()" class="rounded border border-light-outline bg-light-surface px-4 py-2.5 font-body text-body-md tabular-nums">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Description détaillée</span>
+              <textarea rows="4" class="rounded border border-light-outline bg-light-surface px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">Villa contemporaine située dans une impasse calme à Ivandry, dotée d&#39;une piscine chauffée, d&#39;un jardin paysager et d&#39;une installation solaire autonome.</textarea>
+            </label>
+          </section>
+
+          <!-- ÉTAPE 3 : PHOTOGRAPHIES -->
+          <section class="flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-3">3. Photographies du bien</h2>
+            <div class="border-2 border-dashed border-light-outline rounded-md p-8 text-center bg-light-surface-container-low flex flex-col items-center gap-3">
+              <span class="material-symbols-outlined text-[32px] text-accent-deep" aria-hidden="true">add_photo_alternate</span>
+              <p class="font-body text-title-md text-light-on-surface">Glissez vos photographies ici ou parcourez vos fichiers</p>
+              <p class="font-body text-body-md text-light-on-surface-variant">Format JPG ou PNG haute résolution recommandé (jusqu&#39;à 15 photos).</p>
+              <button type="button" class="mt-1 px-5 py-2.5 rounded border border-light-primary font-label text-label-lg hover:bg-light-surface-container transition-colors">Sélectionner des images</button>
+            </div>
+          </section>
+
+          <div class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-4">
+            <button type="button" class="px-5 py-3 rounded border border-light-outline text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">Enregistrer en brouillon</button>
+            <button type="submit" class="px-7 py-3.5 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 font-label text-label-lg transition-colors">Publier mon annonce</button>
+          </div>
+        </form>
+
+        <!-- APERÇU EN DIRECT -->
+        <aside class="lg:col-span-5 sticky top-28 flex flex-col gap-4">
+          <span class="font-label text-label-md uppercase tracking-widest text-accent-deep">Aperçu avant publication</span>
+          <article class="bg-light-surface-container rounded-md overflow-hidden border border-light-outline-variant">
+            <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjVOW-R4EhBbnc4aWGGQYMEUjGxrAHHyJsn3YocLMh-wMzzjmluEna14PRyQFcE5KJERLFRUFLx1GWjW4pa7WaoQujzhfyO5qMK44Pz170husQYcy7LmhQxzb5Zea-BxOiVLLeOiYrQBMrzcqFpFBidrG8wCt8dselwqYCdVuw1nh8t1plYOd1nzxRNWlxgnjo3arWYmemFK1Ggz3YU8uvA6ntWeZVKmzvyDca9b_hEkfcuffBJe8uhoxriA" alt="Aperçu du bien" class="w-full h-full object-cover">
+              <span id="prev-tx" class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">À vendre</span>
+            </div>
+            <div class="p-6 flex flex-col gap-3">
+              <span id="prev-city" class="font-label text-label-md uppercase tracking-wider text-accent-deep">Ivandry, Antananarivo</span>
+              <h3 id="prev-title" class="font-headline text-headline-md text-light-on-surface">Villa d&#39;architecte avec piscine</h3>
+              <p id="prev-price" class="font-body text-headline-sm text-light-on-surface tabular-nums">850 000 000 Ar</p>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center gap-5 text-light-on-surface-variant font-body text-body-md">
+                <span id="prev-beds">4 chambres</span>
+                <span id="prev-baths">3 salles de bain</span>
+                <span id="prev-area" class="tabular-nums">280 m²</span>
+              </div>
+            </div>
+          </article>
+        </aside>
+
+      </div>
+    </main>
+
+    <footer class="bg-light-surface-container border-t border-light-outline-variant py-8 mt-12">
+      <div class="max-w-7xl mx-auto px-5 lg:px-12 flex items-center justify-between text-light-on-surface-variant font-body text-body-md">
+        <span class="font-display text-headline-md tracking-widest uppercase text-light-on-surface">TANORA</span>
+        <span>© 2026 TANORA — Madagascar</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function updatePreview() {
+      const tx = document.querySelector('input[name="tx"]:checked')?.value || 'À vendre';
+      document.getElementById('prev-tx').textContent = tx;
+      document.getElementById('prev-city').textContent = document.getElementById('inp-city').value;
+      document.getElementById('prev-title').textContent = document.getElementById('inp-title').value || 'Titre de votre bien';
+      document.getElementById('prev-price').textContent = document.getElementById('inp-price').value || '0 Ar';
+      document.getElementById('prev-beds').textContent = (document.getElementById('inp-beds').value || 0) + ' chambres';
+      document.getElementById('prev-baths').textContent = (document.getElementById('inp-baths').value || 0) + ' salles de bain';
+      document.getElementById('prev-area').textContent = (document.getElementById('inp-area').value || 0) + ' m²';
+    }
+  </script>
+
+
+</body></html>

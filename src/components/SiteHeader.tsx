@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import SmartLink from './SmartLink';
 
 export type SiteHeaderPage = 'home' | 'offers' | 'agencies';
 
@@ -21,19 +22,19 @@ export default function SiteHeader({ transparentOnTop = true, activePage = 'home
   return (
     <header className={`${transparentOnTop ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 transition-colors duration-surface-enter ease-surface-enter ${isSolid ? 'bg-light-surface-container text-light-on-surface border-b border-light-outline-variant' : 'text-pure-white'}`}>
       <div className="max-w-7xl mx-auto px-5 lg:px-12 h-20 flex items-center justify-between gap-6">
-        <a href="/" className="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
+        <SmartLink to="/" className="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
           <span className="font-display text-headline-md tracking-widest uppercase">TANORA</span>
           <span className="hidden sm:inline-block w-6 h-px bg-accent" aria-hidden="true" />
-        </a>
+        </SmartLink>
         <nav aria-label="Navigation principale" className="hidden lg:flex items-center gap-8">
-          <a href="./accueil.html" aria-current={activePage === 'home' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'home' ? 'border-b border-accent pb-1' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Accueil</a>
-          <a href="./liste_offres.html" aria-current={activePage === 'offers' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'offers' ? 'border-b border-accent pb-1' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Nos offres</a>
-          <a href="./liste_agence.html" aria-current={activePage === 'agencies' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'agencies' ? 'border-b border-accent pb-1' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Trouver une agence</a>
+          <SmartLink to="/" aria-current={activePage === 'home' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'home' ? 'border-b border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Accueil</SmartLink>
+          <SmartLink to="/offres" aria-current={activePage === 'offers' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'offers' ? 'border-b border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Nos offres</SmartLink>
+          <a href="/templates/liste_agence.html" aria-current={activePage === 'agencies' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'agencies' ? 'border-b border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Trouver une agence</a>
         </nav>
         <div className="flex items-center gap-4">
-          <a href="./dashboard.html#favoris" aria-label="Mes favoris" className={`inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${isSolid ? 'hover:bg-light-surface-container-low' : 'hover:bg-pure-white/10'}`}><span className="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span></a>
-          <a href="./connexion.html" className="hidden sm:inline-flex font-label text-label-lg opacity-90 hover:opacity-100 hover:text-accent transition-colors duration-state-change px-2 py-1">Connexion</a>
-          <a href="./form_annonce.html" className="shrink-0 inline-flex items-center justify-center gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white transition-colors duration-state-change">
+          <a href="/templates/dashboard.html#favoris" aria-label="Mes favoris" className={`inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${isSolid ? 'hover:bg-light-surface-container-low' : 'hover:bg-pure-white/10'}`}><span className="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span></a>
+          <a href="/templates/connexion.html" className="hidden sm:inline-flex font-label text-label-lg opacity-90 hover:opacity-100 hover:text-accent transition-colors duration-state-change px-2 py-1">Connexion</a>
+          <a href="/templates/form_annonce.html" className="shrink-0 inline-flex items-center justify-center gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pure-white transition-colors duration-state-change">
             <span className="font-label text-label-md">Déposer une annonce</span>
           </a>
         </div>
