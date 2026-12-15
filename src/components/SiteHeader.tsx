@@ -26,10 +26,10 @@ export default function SiteHeader({ transparentOnTop = true, activePage = 'home
           <span className="font-display text-headline-md tracking-widest uppercase">TANORA</span>
           <span className="hidden sm:inline-block w-6 h-px bg-accent" aria-hidden="true" />
         </SmartLink>
-        <nav aria-label="Navigation principale" className="hidden lg:flex items-center gap-8">
-          <SmartLink to="/" aria-current={activePage === 'home' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'home' ? 'border-b border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Accueil</SmartLink>
-          <SmartLink to="/offres" aria-current={activePage === 'offers' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'offers' ? 'border-b border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Nos offres</SmartLink>
-          <SmartLink to="/agences" aria-current={activePage === 'agencies' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'agencies' ? 'border-b border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Trouver une agence</SmartLink>
+        <nav aria-label="Navigation principale" className="nav-header hidden lg:flex items-center gap-8">
+          <SmartLink to="/" aria-current={activePage === 'home' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'home' ? 'font-bold border-b-2 border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Accueil</SmartLink>
+          <SmartLink to="/offres" aria-current={activePage === 'offers' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'offers' ? 'font-bold border-b-2 border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Nos offres</SmartLink>
+          <SmartLink to="/agences" aria-current={activePage === 'agencies' ? 'page' : undefined} className={`font-label text-label-lg transition-colors duration-state-change ${activePage === 'agencies' ? 'font-bold border-b-2 border-accent' : 'opacity-90 hover:opacity-100 hover:text-accent'}`}>Trouver une agence</SmartLink>
         </nav>
         <div className="flex items-center gap-4">
           <a href="/templates/dashboard.html#favoris" aria-label="Mes favoris" className={`inline-flex items-center justify-center w-10 h-10 rounded-full transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${isSolid ? 'hover:bg-light-surface-container-low' : 'hover:bg-pure-white/10'}`}><span className="material-symbols-outlined text-[20px]" aria-hidden="true">favorite</span></a>
