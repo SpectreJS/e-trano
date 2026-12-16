@@ -45,8 +45,9 @@ button {
    grid-template-columns: repeat(3, 1fr) 200px;
    gap: 20px;
    width: 100%;
+   align-items: flex-end;
 }
 
 .btn-filter{
-   align-self: center;
+   height: fit-content;
 }
