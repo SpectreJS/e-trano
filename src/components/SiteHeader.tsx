@@ -23,7 +23,7 @@ export default function SiteHeader({ transparentOnTop = true, activePage = 'home
     <header className={`${transparentOnTop ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 transition-colors duration-surface-enter ease-surface-enter ${isSolid ? 'bg-light-surface-container text-light-on-surface border-b border-light-outline-variant' : 'text-pure-white'}`}>
       <div className="max-w-7xl mx-auto px-5 lg:px-12 h-20 flex items-center justify-between gap-6">
         <SmartLink to="/" className="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-sm">
-          <span className="font-display text-headline-md tracking-widest uppercase">TANORA</span>
+          <span className="font-display text-headline-md tracking-widest uppercase">e-trano</span>
           <span className="hidden sm:inline-block w-6 h-px bg-accent" aria-hidden="true" />
         </SmartLink>
         <nav aria-label="Navigation principale" className="nav-header hidden lg:flex items-center gap-8">

@@ -30,7 +30,7 @@ export default function OffersPage() {
 
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = 'TANORA — Recherche immobilière à Madagascar';
+    document.title = 'e-trano — Recherche immobilière à Madagascar';
     return () => {
       document.title = previousTitle;
     };

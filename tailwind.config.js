@@ -5,10 +5,10 @@ export default {
   theme: {
     extend: {
       colors: {
-        'obsidian-ink': '#191919', 'champagne-gold': '#B58A58', 'pure-white': '#FFFFFF',
-        accent: '#B58A58', 'on-accent': '#191919', 'accent-deep': '#7C572A',
-        'accent-tint': '#FFEEDF', 'surface-dark': '#171918', 'on-surface-dark': '#F7F6F2',
-        'on-surface-dark-muted': '#C9C6BE', 'light-primary': '#191919', 'light-on-primary': '#FFFFFF',
+        'obsidian-ink': '#191919', 'champagne-gold': '#7CE6D7', 'pure-white': '#FFFFFF',
+        accent: '#7CE6D7', 'on-accent': '#191919', 'accent-deep': '#218F82',
+        'accent-tint': '#DCF9F4', 'surface-dark': '#171918', 'on-surface-dark': '#F7F6F2',
+        'on-surface-dark-muted': '#C9C6BE', 'light-primary': '#7CE6D7', 'light-on-primary': '#191919',
         'light-surface': '#F7F6F2', 'light-on-surface': '#191919',
         'light-surface-container-low': '#F3F1E8', 'light-surface-container': '#FFFFFF',
         'light-on-surface-variant': '#5F5F58', 'light-outline': '#C9C6BE',

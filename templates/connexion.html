@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="fr"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TANORA — Connexion &amp; Inscription</title>
+  <title>e-trano — Connexion &amp; Inscription</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -130,7 +130,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <main class="lg:col-span-6 flex flex-col justify-between px-6 sm:px-12 lg:px-16 py-10">
       <header class="flex items-center justify-between">
         <a href="../homepage/Homepage.html" class="flex items-center gap-3">
-          <span class="font-display text-headline-md tracking-widest uppercase text-light-on-surface">TANORA</span>
+          <span class="font-display text-headline-md tracking-widest uppercase text-light-on-surface">e-trano</span>
           <span class="w-6 h-px bg-accent" aria-hidden="true"></span>
         </a>
         <a href="../homepage/Homepage.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">
@@ -205,7 +205,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <input type="password" required placeholder="8 caractères minimum" class="w-full rounded border border-light-outline bg-light-surface-container px-4 py-3 font-body text-body-md focus:border-accent focus:ring-1 focus:ring-accent">
           </label>
           <button type="submit" class="mt-2 w-full py-3.5 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 font-label text-label-lg transition-colors">
-            Créer mon compte TANORA
+            Créer mon compte e-trano
           </button>
         </form>
 
@@ -225,7 +225,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
 
       <footer class="font-body text-body-md text-light-on-surface-variant">
-        © 2026 TANORA — Madagascar
+        © 2026 e-trano — Madagascar
       </footer>
     </main>
 
@@ -267,7 +267,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       } else if (mode === 'register') {
         regForm.classList.remove('hidden'); regForm.classList.add('flex');
         tabReg.classList.add('bg-light-primary', 'text-light-on-primary');
-        title.textContent = 'Rejoindre TANORA.';
+        title.textContent = 'Rejoindre e-trano.';
         sub.textContent = 'Créez votre compte pour sauvegarder vos biens favoris ou publier votre annonce.';
       } else {
         forgotForm.classList.remove('hidden'); forgotForm.classList.add('flex');

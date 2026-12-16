@@ -93,8 +93,8 @@ export default function AgencesPage() {
           <div className="max-w-5xl mx-auto px-5 lg:px-12 text-center flex flex-col items-center gap-6">
             <span className="font-label text-label-md uppercase tracking-widest text-accent-tint">Professionnels de l'immobilier</span>
             <h2 className="font-display text-display-lg-mobile md:text-display-lg text-pure-white text-balance max-w-2xl">Vous êtes une agence immobilière ?</h2>
-            <p className="font-body text-body-lg text-on-surface-dark-muted max-w-xl text-pretty">Développez votre visibilité et présentez vos biens immobiliers à des milliers de visiteurs grâce à TANORA.</p>
-            <button type="button" onClick={() => { setJoinSent(false); setJoinOpen(true); }} className="mt-2 inline-flex items-center justify-center gap-2 px-8 py-4 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 transition-colors"><span className="font-label text-label-lg">Rejoindre TANORA</span></button>
+            <p className="font-body text-body-lg text-on-surface-dark-muted max-w-xl text-pretty">Développez votre visibilité et présentez vos biens immobiliers à des milliers de visiteurs grâce à e-trano.</p>
+            <button type="button" onClick={() => { setJoinSent(false); setJoinOpen(true); }} className="mt-2 inline-flex items-center justify-center gap-2 px-8 py-4 rounded bg-accent text-on-accent hover:bg-champagne-gold/90 transition-colors"><span className="font-label text-label-lg">Rejoindre e-trano</span></button>
           </div>
         </section>
       </main>
@@ -102,7 +102,7 @@ export default function AgencesPage() {
 
       {joinOpen && <div className="fixed inset-0 z-[60] flex items-start justify-center overflow-y-auto bg-surface-dark/60 p-4" onClick={(event) => { if (event.target === event.currentTarget) setJoinOpen(false); }}>
         <section role="dialog" aria-modal="true" aria-labelledby="join-agency-title" className="my-12 w-full max-w-lg rounded-md border border-light-outline-variant bg-light-surface-container p-6 text-light-on-surface shadow-xl">
-          <div className="mb-6 flex items-start justify-between gap-4"><div><span className="font-label text-label-md uppercase tracking-widest text-accent-deep">Partenariat professionnel</span><h2 id="join-agency-title" className="mt-2 font-headline text-headline-md">Rejoindre TANORA</h2></div><button type="button" onClick={() => setJoinOpen(false)} aria-label="Fermer" className="material-symbols-outlined rounded p-1 text-light-on-surface-variant hover:bg-light-surface-container-low">close</button></div>
+          <div className="mb-6 flex items-start justify-between gap-4"><div><span className="font-label text-label-md uppercase tracking-widest text-accent-deep">Partenariat professionnel</span><h2 id="join-agency-title" className="mt-2 font-headline text-headline-md">Rejoindre e-trano</h2></div><button type="button" onClick={() => setJoinOpen(false)} aria-label="Fermer" className="material-symbols-outlined rounded p-1 text-light-on-surface-variant hover:bg-light-surface-container-low">close</button></div>
           {joinSent ? <div role="status" className="rounded border border-light-outline-variant bg-light-surface-container-low p-4 font-body text-body-md">Votre demande a bien été enregistrée. Notre équipe vous recontactera.</div> : <form onSubmit={submitJoinRequest} className="flex flex-col gap-4">
             <label className="flex flex-col gap-1.5"><span className="font-label text-label-md">Nom de l'agence</span><input required className="rounded border border-light-outline bg-light-surface px-3.5 py-2.5 font-body text-body-md" /></label>
             <label className="flex flex-col gap-1.5"><span className="font-label text-label-md">Adresse email professionnelle</span><input type="email" required className="rounded border border-light-outline bg-light-surface px-3.5 py-2.5 font-body text-body-md" /></label>

@@ -1,4 +1,4 @@
-@mixin focus-ring($color: #b58a58) {
+@mixin focus-ring($color: #7ce6d7) {
   &:focus-visible {
     outline: 2px solid $color;
     outline-offset: 2px;

@@ -18,7 +18,7 @@ export default function AgencyDetailsPage() {
   useEffect(() => {
     if (!agency) return;
     const previousTitle = document.title;
-    document.title = `TANORA — ${agency.name}`;
+    document.title = `e-trano — ${agency.name}`;
     return () => {
       document.title = previousTitle;
     };

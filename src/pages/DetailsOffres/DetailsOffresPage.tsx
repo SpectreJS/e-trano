@@ -125,7 +125,7 @@ function PropertyDetails({ offer }: { offer: Offer }) {
 
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = `TANORA — ${offer.title} à ${offer.location}`;
+    document.title = `e-trano — ${offer.title} à ${offer.location}`;
     return () => {
       document.title = previousTitle;
     };
@@ -195,7 +195,7 @@ function PropertyDetails({ offer }: { offer: Offer }) {
           <aside className="lg:col-span-4">
             <div data-reveal className="lg:sticky lg:top-28 bg-light-surface-container rounded-md border border-light-outline-variant p-6 flex flex-col gap-6">
               <div className="flex items-center gap-4 pb-5 border-b border-light-outline-variant">
-                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=85" alt="Miora Rasoanaivo, conseillère TANORA" className="w-14 h-14 rounded-full object-cover border border-light-outline-variant" />
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=160&q=85" alt="Miora Rasoanaivo, conseillère e-trano" className="w-14 h-14 rounded-full object-cover border border-light-outline-variant" />
                 <div><span className="font-label text-label-md uppercase tracking-wider text-accent-deep">Agence partenaire</span><h2 className="font-headline text-headline-md text-light-on-surface">Miora Rasoanaivo</h2><p className="font-body text-body-md text-light-on-surface-variant">Ivandry Immobilier Conseil</p></div>
               </div>
               <a href="https://wa.me/261340000000" target="_blank" rel="noopener noreferrer" className="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded bg-success text-on-success hover:opacity-95 font-label text-label-lg transition-opacity"><span className="material-symbols-outlined text-[20px]" aria-hidden="true">chat</span><span>Contacter sur WhatsApp</span></a>
