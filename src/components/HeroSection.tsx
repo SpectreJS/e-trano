@@ -1,8 +1,4 @@
-import { useState } from 'react';
-
 export default function HeroSection() {
-   const [budget, setBudget] = useState<BudgetRangeValues>({ min: '', max: '' });
-
    return (
       <section className="relative min-h-[820px] flex flex-col justify-end pb-16 pt-32 bg-surface-dark text-on-surface-dark overflow-hidden">
          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85" alt="Villa contemporaine avec piscine à Madagascar entourée d'une végétation tropicale" className="absolute inset-0 w-full h-full object-cover" />
